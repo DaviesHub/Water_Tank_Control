@@ -1,0 +1,27 @@
+<CodeBlock language="gitignore" editable>
+# MATLAB temporary and autosave files
+*.asv
+*.m~
+*.autosave
+*.slx.autosave
+*.slx.r*
+*.mdl.r*
+
+Simulink cache and generated files
+slprj/
+sccprj/
+*.slxc
+*_grt_rtw/
+*_ert_rtw/
+*_slrt_rtw/
+codegen/
+MATLAB crash logs
+matlab_crash_dump.*
+octave-workspace
+Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+Editor settings
+.vscode/
+</CodeBlock>
